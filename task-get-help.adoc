@@ -7,7 +7,7 @@ summary: 'NetApp proporciona soporte para BlueXP de distintas maneras. Hay ampli
 = Obtener ayuda
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -15,6 +15,7 @@ NetApp proporciona soporte para NetApp Console y sus servicios en la nube de div
 
 
 
+[[get-support-for-a-cloud-provider-file-service]]
 == Obtenga soporte para un servicio de archivos de un proveedor de nube
 
 Para obtener soporte técnico relacionado con un servicio de archivos de un proveedor de nube, su infraestructura o cualquier solución que utilice el servicio, consulte la documentación de ese producto.
@@ -28,6 +29,7 @@ Para recibir soporte técnico específico para NetApp y sus soluciones de almace
 
 
 
+[[use-self-support-options]]
 == Utilice opciones de autosuficiencia
 
 Estas opciones están disponibles de forma gratuita, las 24 horas del día, los 7 días de la semana:
@@ -48,6 +50,7 @@ Busque en la base de conocimientos de NetApp para encontrar artículos útiles p
 
 
 
+[[create-a-case-with-netapp-support]]
 == Cree un caso con el soporte de NetApp
 
 Además de las opciones de autosoporte anteriores, puede trabajar con un especialista de soporte de NetApp para resolver cualquier problema después de activar el soporte.
@@ -84,7 +87,7 @@ Los archivos adjuntos están limitados a 25 MB por archivo. Se admiten las sigui
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-create-case.png["Una captura de pantalla del formulario Crear un caso que le permite crear un caso con el soporte de NetApp ."]
+image:screenshot-create-case.png["Una captura de pantalla del formulario Crear un caso que le permite crear un caso con el soporte de NetApp ."]
 
 
 
@@ -104,6 +107,7 @@ Este error podría significar que la cuenta NSS y la empresa registrada con la q
 
 
 
+[[manage-your-support-cases]]
 == Gestione sus casos de soporte
 
 Puede ver y administrar casos de soporte activos y resueltos directamente desde la Consola. Podrás gestionar los casos asociados a tu cuenta NSS y a tu empresa.
@@ -137,10 +141,10 @@ La página *Administración de casos* muestra los casos abiertos relacionados co
 ** En *Casos de la organización*, seleccione *Ver* para ver todos los casos asociados a su empresa.
 ** Modifique el rango de fechas eligiendo un rango de fechas exacto o eligiendo un período de tiempo diferente.
 ** Filtrar el contenido de las columnas.
-** Cambie las columnas que aparecen en la tabla seleccionandoimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-columns.png["El icono más que aparece en la tabla"] y luego elegir las columnas que desea mostrar.
+** Cambia las columnas que aparecen en la tabla seleccionando image:icon-table-columns.png["El icono más que aparece en la tabla"] y luego elige las columnas que te gustaría mostrar.
 
 
-. Gestionar un caso existente seleccionandoimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-action.png["Un icono con tres puntos que aparece en la última columna de la tabla."] y seleccionando una de las opciones disponibles:
+. Gestiona un caso existente seleccionando image:icon-table-action.png["Un icono con tres puntos que aparece en la última columna de la tabla."] y eligiendo una de las opciones disponibles:
 +
 ** *Ver caso*: Ver detalles completos sobre un caso específico.
 ** *Actualizar notas del caso*: proporcione detalles adicionales sobre su problema o seleccione *Cargar archivos* para adjuntar hasta un máximo de cinco archivos.

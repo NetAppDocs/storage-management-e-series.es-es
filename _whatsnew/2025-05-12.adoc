@@ -4,6 +4,7 @@
 
 
 
+[[bluexp-access-role-needed]]
 === Se necesita el rol de acceso a BlueXP
 
 Ahora necesitas una de las siguientes funciones de acceso para ver, descubrir o gestionar E-Series en BlueXP: Organization admin, Folder or project admin, Storage admin o System health specialist. https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Obtenga más información sobre los roles de acceso de BlueXP ."^]
